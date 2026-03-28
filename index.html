@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Caso de Uso - Kendall</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.section {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    color: #444;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-print {
+    background: #28a745;
+    color: white;
+}
+
+.btn-clear {
+    background: #dc3545;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+@media print {
+    body {
+        background: white;
+    }
+    .buttons {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📄 Caso de Uso</h1>
+
+    <div class="section">
+        <label>ID:</label>
+        <input type="text">
+    </div>
+
+    <div class="section">
+        <label>Nombre:</label>
+        <input type="text">
+    </div>
+
+    <div class="section">
+        <label>Actor(es):</label>
+        <input type="text">
+    </div>
+
+    <div class="section">
+        <label>Descripción:</label>
+        <textarea></textarea>
+    </div>
+
+    <div class="section">
+        <label>Precondiciones:</label>
+        <textarea></textarea>
+    </div>
+
+    <div class="section">
+        <label>Postcondiciones:</label>
+        <textarea></textarea>
+    </div>
+
+    <div class="section">
+        <label>Flujo Principal:</label>
+        <textarea></textarea>
+    </div>
+
+    <div class="section">
+        <label>Flujos Alternativos:</label>
+        <textarea></textarea>
+    </div>
+
+    <div class="section">
+        <label>Reglas de Negocio:</label>
+        <textarea></textarea>
+    </div>
+
+    <div class="section">
+        <label>Prioridad:</label>
+        <select>
+            <option>Alta</option>
+            <option>Media</option>
+            <option>Baja</option>
+        </select>
+    </div>
+
+    <div class="buttons">
+        <button class="btn-print" onclick="window.print()">🖨️ Guardar PDF</button>
+        <button class="btn-clear" onclick="limpiar()">🧹 Limpiar</button>
+    </div>
+</div>
+
+<script>
+function limpiar() {
+    document.querySelectorAll("input, textarea").forEach(e => e.value = "");
+}
+</script>
+
+</body>
+</html>
